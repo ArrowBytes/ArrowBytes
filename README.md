@@ -25,7 +25,7 @@ processing and model pipelines to the web and mobile apps people actually use.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Prompt Architect](https://github.com/ArrowBytes/prompt-architect)**<br/><sub>[Live demo](https://prompt-architect-eta.vercel.app/)</sub> | Deployed web app that turns rough ideas into structured prompts for text, image and video models, with user accounts, history and a public community feed. | Next.js · TypeScript · Supabase · OpenAI · Vercel |
+| **[Prompt Architect](https://github.com/ArrowBytes/prompt-architect)** | Web app that turns rough ideas into structured prompts for text, image and video models, with user accounts, history and a public community feed. | Next.js · TypeScript · Supabase · OpenAI |
 | **[Semantic Book Recommender](https://github.com/ArrowBytes/book-recommender)** | Recommends books from a natural-language description, filtered by genre and emotional tone, across 5,197 titles. | LangChain · ChromaDB · Hugging Face · Gradio |
 | **[Game Theory RAG](https://github.com/ArrowBytes/naive-rag-system)** | Retrieval-augmented Q&A over a game-theory knowledge base, built from scratch: chunking, embeddings, vector search, grounded answers. | Python · ChromaDB · OpenAI |
 | **[COPD Care App](https://github.com/ArrowBytes/copd-care-app)** | Mobile health app for COPD patients: symptom tracking with charts, nearby doctors, breathing exercises and a real-time community chat. | React Native · Expo · Firebase · Google Places |
